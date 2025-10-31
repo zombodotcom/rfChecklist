@@ -1,0 +1,14 @@
+[
+  {
+    "act": 0.5,
+    "title": "Optional Mule (Witch)",
+    "meta": "Grab early INT gear & gems for Marauder",
+    "items": [
+      {"id":"mule-create","group":"Witch Mule","title":"Create Witch; rush to Mud Flats","tags":["witch","mule"]},
+      {"id":"mule-gems","group":"Witch Mule","title":"Pick up Rolling Magma, Arcane Surge, Frost Blink, Flame Wall, Elemental Proliferation","tags":["gems"]},
+      {"id":"mule-hailrake","group":"Witch Mule","title":"Kill Hailrake → Quicksilver + Ele Prolif","tags":["flask","gems"]},
+      {"id":"mule-goathorns","group":"Witch Mule","title":"Buy/save 2x Goat Horns (flat fire to spells)","tags":["weapons","damage"]}
+    ]
+  }
+]
+

@@ -1,0 +1,19 @@
+[
+  {
+    "act": 3,
+    "title": "Act 3 – Gems, Trials, First Lab",
+    "meta": "Purity of Elements, Library gems, 4-links, Dominus",
+    "items": [
+      {"id":"a3-purity","group":"Auras","title":"Enable Purity of Elements (ailment immunity + res)","tags":["auras","res"]},
+      {"id":"a3-sovereignty","group":"Tree","title":"Path a point or two into Sovereignty for aura reservation if needed","tags":["tree","auras"]},
+      {"id":"a3-gamble-4l","group":"Vendors","title":"Gamble for 4-link RF piece (3B1R) and Fire Trap piece (G G B R)","tags":["links","vendors"]},
+      {"id":"a3-library","group":"Library","title":"Unlock Library; buy Fire Trap, Efficacy, Ele Focus, Swift Affliction, Trap&Mine, Burning Damage","tags":["library","gems"]},
+      {"id":"a3-curse","group":"Curses","title":"Use Flammability supported by Lifetap; drop Flame Wall","tags":["curse","lifetap"]},
+      {"id":"a3-move","group":"Movement","title":"Shield Charge + Faster Attacks + Momentum + Lifetap; Frost Blink utility","tags":["movement","links"]},
+      {"id":"a3-trials","group":"Trials","title":"Complete Crematorium, Catacombs, and Imperial Gardens trials","tags":["lab","trials"]},
+      {"id":"a3-normal-lab","group":"Labyrinth","title":"Do Normal Lab after 6 trials; take preferred first ascendancy","tags":["lab","ascendancy"]},
+      {"id":"a3-dominus","group":"Boss","title":"Dominus: avoid Touch of God; kill adds on teleports; keep traps down","tags":["boss","tips"]}
+    ]
+  }
+]
+

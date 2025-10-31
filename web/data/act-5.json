@@ -1,0 +1,16 @@
+[
+  {
+    "act": 5,
+    "title": "Act 5 – Swap to Fire Trap, Kitava",
+    "meta": "Fire Trap main, res penalty planning, Lily unlock soon",
+    "items": [
+      {"id":"a5-firetrap-main","group":"Skills","title":"Swap Rolling Magma → Fire Trap as main clear/single-target","tags":["firetrap","swap"]},
+      {"id":"a5-firetrap-links","group":"Links","title":"Fire Trap links: G G B R (Combustion) → later G G G R (Swift Affliction)","tags":["links"]},
+      {"id":"a5-utula","group":"Boss","title":"Utula: avoid chaos clouds; keep moving","tags":["boss","chaos"]},
+      {"id":"a5-avarius","group":"Boss","title":"Avarius: don’t stand in beams; pre-place traps","tags":["boss"]},
+      {"id":"a5-kitava","group":"Boss","title":"Kitava A5: avoid heart explosions and hand slams; kill adds quickly","tags":["boss","tips"]},
+      {"id":"a5-res-penalty","group":"Aftermath","title":"After Kitava: -30% all res. Plan to re-cap in Act 6","tags":["res","penalty"]}
+    ]
+  }
+]
+

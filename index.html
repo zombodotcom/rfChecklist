@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pohx RF Chieftain – Campaign Checklist</title>
+  <meta name="description" content="Single-page, data-driven checklist for Pohx's Righteous Fire Chieftain campaign progression.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./web/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <h1>Pohx RF Chieftain</h1>
+      <p class="subtitle">Act 1–10 campaign checklist • 3.27 League Start • DRY • offline-ready</p>
+    </div>
+    <nav class="toolbar">
+      <input id="search" type="search" placeholder="Search tasks, gems, acts…" aria-label="Search">
+      <select id="actFilter" aria-label="Filter by Act">
+        <option value="">All Acts</option>
+      </select>
+      <select id="viewFilter" aria-label="Filter by Status">
+        <option value="">All</option>
+        <option value="pending">Pending</option>
+        <option value="done">Completed</option>
+      </select>
+      <a class="btn" href="https://pohx.net" target="_blank" rel="noopener" title="Open PoB & notes">PoB</a>
+      <button id="exportProgress" class="btn" title="Export progress">Export</button>
+      <button id="importProgress" class="btn" title="Import progress">Import</button>
+      <input id="importFile" type="file" accept="application/json" style="display:none">
+      <button id="expandAll" class="btn" title="Expand/Collapse">Expand</button>
+      <button id="reset" class="btn btn-danger" title="Reset progress">Reset</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="intro" class="card">
+      <h2>How to use</h2>
+      <ul>
+        <li>Checklist is grouped by Acts and key milestones; progress is saved automatically to your browser.</li>
+        <li>Use search to find specific gems, quests, or notes (e.g. “Library”, “Fire Trap”, “Ruby Flask”).</li>
+        <li>Toggle acts, filter by status, and reset any time. Works fully offline once loaded.</li>
+      </ul>
+      <p class="sources">Sources: transcripts and notes in this repo; see <a href="./LICENSE" target="_blank" rel="noopener">LICENSE (MIT)</a>.</p>
+    </section>
+
+    <section class="card">
+      <h2>League Start (3.27) Defaults</h2>
+      <ul>
+        <li>Enable Purity of Elements early (ailment immunity, easy res cap).</li>
+        <li>Bandits: Help Kraityn (8% movement speed) or kill all for a point.</li>
+        <li>At 16: craft 2x Ruby Rings and bench Fire Res; allocate Fire Mastery to sustain RF.</li>
+        <li>Main skill path: Rolling Magma → Fire Trap (keep FT leveling from Act 3 Library).</li>
+        <li>Flasks: Ruby + Granite are priority QoL and defense boosts.</li>
+      </ul>
+    </section>
+
+    <section id="checklist" class="accordion" aria-live="polite"></section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="left">
+      <a href="https://pohx.net" target="_blank" rel="noopener">pohx.net</a>
+      <span class="dot">•</span>
+      <a href="https://www.youtube.com/@PohxKappa" target="_blank" rel="noopener">YouTube</a>
+    </div>
+    <div class="right">
+      <span>Open source (MIT)</span>
+      <span class="dot">•</span>
+      <a href="https://github.com/" target="_blank" rel="noopener">Fork</a>
+    </div>
+  </footer>
+  <!-- Inline checklist fallback so it works from file:// without a server -->
+  <script id="checklist-data" type="application/json">[
+  {"act":0,"title":"Pre-Campaign Setup","meta":"Get PoB + filter + vendor regex ready","items":[{"id":"pre-pob","group":"Setup","title":"Download PoB from pohx.net and load the RF Chieftain build","note":"Use Loadout feature for tree/skills/items sync","tags":["PoB","loadout"]},{"id":"pre-filter","group":"Setup","title":"Install Pohx campaign loot filter","note":"From pohx.net profile link","tags":["filter"]},{"id":"pre-regex","group":"Setup","title":"Copy vendor regex from PoB notes","note":"Paste into vendor search for INT / 3-links / 4-links","tags":["regex","vendors"]}]},
+  {"act":0.5,"title":"Optional Mule (Witch)","meta":"Grab early INT gear & gems for Marauder","items":[{"id":"mule-create","group":"Witch Mule","title":"Create Witch and rush to Mud Flats","tags":["witch","mule"]},{"id":"mule-gems","group":"Witch Mule","title":"Get Rolling Magma, Arcane Surge, Frost Blink, Flame Wall","tags":["gems"]},{"id":"mule-hailrake","group":"Witch Mule","title":"Kill Hailrake for Quicksilver + Elemental Prolif","tags":["hailrake","flask"]},{"id":"mule-goathorns","group":"Witch Mule","title":"Buy/save 2x Goat Horn wands (flat fire to spells)","tags":["weapons","damage"]}]},
+  {"act":1,"title":"The Intelligence Hunt","meta":"Rolling Magma + Flame Wall; find INT fast","items":[{"id":"a1-int-gear","group":"Core","title":"Use vendor regex to find INT gear; check every level if stuck","tags":["INT","regex"]},{"id":"a1-move","group":"Core","title":"Prioritize 10–15% movement speed boots","tags":["movement"]},{"id":"a1-combustion","group":"Vendors","title":"Buy Combustion in Lower Prison (Nessa)","tags":["gem","combustion"]},{"id":"a1-hailrake","group":"Quests","title":"Kill Hailrake for Quicksilver + Ele Prolif","tags":["flask"]},{"id":"a1-brutus","group":"Quests","title":"Kill Brutus (Flame Wall + Magma taps)","tags":["boss"]}]},
+  {"act":2,"title":"Prep and Enable Righteous Fire","meta":"Hit 16; stack fire res; take fire mastery","items":[{"id":"a2-library","group":"Library","title":"Unlock Library and buy: Fire Trap, Efficacy, Ele Focus, Swift Affliction, Trap & Mine Damage, Burning Damage","tags":["library","gems"]},{"id":"a2-ruby-rings","group":"Fire Res","title":"Do Iron Ring + red gem → craft 2x Ruby Rings","tags":["craft","res"]},{"id":"a2-craft-fire","group":"Fire Res","title":"Craft Fire Res on amulet/belt/gloves (bench; use Transmutes)","tags":["bench"]},{"id":"a2-fire-mastery","group":"Tree","title":"Allocate Fire mastery for RF sustain (+regen from uncapped fire res)","tags":["mastery","sustain"]},{"id":"a2-get-rf","group":"Quest","title":"Kill Fidelitas → buy Righteous Fire from Silk; turn RF on","tags":["rf"]},{"id":"a2-bandits","group":"Bandits","title":"Help Kraityn (8% movespeed) or kill all for point","tags":["bandits"]}]},
+  {"act":3,"title":"First 4-links, Auras, Trials","meta":"RF+FT links; Purity of Elements; complete 6 trials","items":[{"id":"a3-4links","group":"Gear","title":"Gamble for 4-link gloves/helm/boots (not weapon/shield)","tags":["gamble","links"]},{"id":"a3-rf-links","group":"Links","title":"RF: RF + Ele Focus + Burning Dmg + Efficacy","tags":["links","rf"]},{"id":"a3-ft-links","group":"Links","title":"Fire Trap: FT + Trap&Mine + Combustion + Life Tap","tags":["links","fire trap"]},{"id":"a3-move","group":"Movement","title":"Shield Charge + Faster Attacks + Momentum + Life Tap; Frost Blink","tags":["movement"]},{"id":"a3-auras","group":"Auras","title":"Turn on Purity of Elements (+ Vitality or Herald of Thunder)","tags":["auras"]},{"id":"a3-trials","group":"Lab Trials","title":"Complete 6 trials (Lower Prison, Crypt, Chamber of Sins, Crematorium, Catacombs, Imperial Gardens)","tags":["lab"]}]},
+  {"act":4,"title":"Normal Lab + Big Regen","meta":"Ascend; rush Hardy; Divine Judgment soon","items":[{"id":"a4-asc","group":"Ascendancy","title":"Normal Lab → Tasalio, Cleansing Water (res cap QoL)","tags":["ascendancy","tasalio"]},{"id":"a4-golem","group":"Golems","title":"Pick Flame Golem (damage) or Stone Golem (regen)","tags":["golem"]},{"id":"a4-hardy","group":"Tree","title":"Path to Hardy cluster + 50 life recovery mastery","tags":["regen","mastery"]},{"id":"a4-divine-judgment","group":"Tree","title":"Move toward Divine Judgment (ele dmg)","tags":["damage"]}]},
+  {"act":5,"title":"Swap to Fire Trap + Kitava 1","meta":"FT becomes main; prepare for -30% res","items":[{"id":"a5-ft-main","group":"Core","title":"Make Fire Trap your main clear/single target (keep leveling FT)","tags":["fire trap"]},{"id":"a5-ft-colors","group":"Links","title":"Ensure FT colors: G-G-B-R (later G-G-G-R)","tags":["sockets"]},{"id":"a5-kitava","group":"Boss","title":"Kill Kitava (avoid waves/overlaps). Rebuild res after -30%","tags":["kitava","res"]}]},
+  {"act":6,"title":"Rebuild Resistances","meta":"Recraft fire res; keep 4-links coming","items":[{"id":"a6-recap","group":"Resists","title":"Re-cap all res to 75% (overcap fire preferred)","tags":["res"]},{"id":"a6-gamble","group":"Gear","title":"Gamble for upgrades; focus life + fire res + regen","tags":["gamble"]},{"id":"a6-bosses","group":"Bosses","title":"Kill Tukohama, Abberath, Ryslatha","tags":["boss"]}]},
+  {"act":7,"title":"Cruel Lab Prep + Ascend 2","meta":"Pick Hinekora (clear) or Ramako (single target)","items":[{"id":"a7-trials","group":"Lab Trials","title":"Complete Act 7 trials (Den, Chamber of Sins L2)","tags":["lab"]},{"id":"a7-asc2","group":"Ascendancy","title":"Cruel Lab → Hinekora, Death’s Fury (or Ramako Sun’s Light)","tags":["ascendancy"]},{"id":"a7-ramako-swap","group":"If Ramako","title":"If Ramako: swap Combustion→Swift Affliction on FT; Flammability→Punishment","tags":["links","curse"]}]},
+  {"act":8,"title":"Pantheons + Solaris/Lunaris","meta":"Enable Brine King + Ralakesh","items":[{"id":"a8-pantheon","group":"Pantheon","title":"Select Brine King (stun) + Ralakesh (bleed)","tags":["pantheon"]},{"id":"a8-recipe","group":"Crafting","title":"Grab fire damage craft in Solaris Temple L2","tags":["craft"]},{"id":"a8-doedre","group":"Boss","title":"Doedre: cleanse stacks via valve; avoid forms","tags":["boss"]}]},
+  {"act":9,"title":"Flask Power Spikes","meta":"Ruby + Granite are huge QoL","items":[{"id":"a9-ruby","group":"Flasks","title":"Equip Ruby Flask (+40% fire res, +5% max fire res)","tags":["flask","regen"]},{"id":"a9-granite","group":"Flasks","title":"Equip Granite Flask (big armor; better with Determination)","tags":["flask","defense"]},{"id":"a9-trinity","group":"Boss","title":"Quarry Trinity fight; then Rotting Core","tags":["boss"]}]},
+  {"act":10,"title":"Merc Lab + Final Kitava","meta":"Finish ascendancy; defeat Kitava (-30% res)","items":[{"id":"a10-asc3","group":"Ascendancy","title":"Merciless Lab → take remaining Hinekora/Ramako","tags":["ascendancy"]},{"id":"a10-kitava","group":"Boss","title":"Kill Kitava (avoid overlaps; move during waves)","tags":["boss"]}]},
+  {"act":11,"title":"Post-Campaign Priorities","meta":"Early maps and core upgrades","items":[{"id":"pc-res","group":"Resists","title":"Fix resists to 75%+; overcap fire","tags":["res"]},{"id":"pc-elderhelm","group":"Gear","title":"Craft Elder helm with Conc Effect + Burning Damage (Harvest Reforge Fire)","tags":["elder","craft"]},{"id":"pc-shaper-shield","group":"Gear","title":"Get Shaper shield with 3–5% life recovery on block","tags":["shield","survivability"]},{"id":"pc-ignite-prolif","group":"Clear","title":"Set up Ignite Prolif (Fan the Flames cluster or Exarch gloves)","tags":["clear","ignite"]},{"id":"pc-ft21","group":"Damage","title":"Corrupt multiple Fire Traps to hit level 21","tags":["damage","gems"]}]}
+  ]</script>
+
+  <script src="./web/app.js" type="module"></script>
+</body>
+</html>
+

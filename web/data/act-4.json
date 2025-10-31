@@ -1,0 +1,17 @@
+[
+  {
+    "act": 4,
+    "title": "Act 4 – Kaom, Daresso, Malachai",
+    "meta": "Golem, Increased AoE for RF, single-target prep",
+    "items": [
+      {"id":"a4-golem","group":"Quests","title":"Take Stone Golem (regen) or Flame Golem (damage)","tags":["gems"]},
+      {"id":"a4-chaos-golem-offhand","group":"Gems","title":"Optionally level a Chaos Golem in offhand for later mapping","tags":["gems","optional"]},
+      {"id":"a4-rf-aoe","group":"Links","title":"After first quest reward: swap RF Efficacy → Increased Area of Effect","tags":["links","rf"]},
+      {"id":"a4-firetrap-setup","group":"Links","title":"Level Fire Trap in offhand if not swapped yet","tags":["gems","leveling"]},
+      {"id":"a4-daresso","group":"Boss","title":"Daresso: dodge flurries; keep moving and trap on him","tags":["boss","tips"]},
+      {"id":"a4-kaom","group":"Boss","title":"Kaom: avoid slams; pre-place traps; Ruby flask for safety","tags":["boss","flasks"]},
+      {"id":"a4-malachai","group":"Boss","title":"Malachai: break hearts, avoid degen pools, move for slams","tags":["boss","tips"]}
+    ]
+  }
+]
+

@@ -1,0 +1,16 @@
+[
+  {
+    "act": 0,
+    "title": "Pantheon & Lab Reference",
+    "meta": "Selections, upgrades, and trial locations",
+    "items": [
+      {"id":"pan-brine","group":"Pantheon","title":"Major: Brine King (anti-stun chain). Upgrade later with Divine Vessel + map boss","tags":["pantheon"]},
+      {"id":"pan-ralakesh","group":"Pantheon","title":"Minor: Ralakesh (bleed protection). Swap as needed","tags":["pantheon","bleed"]},
+      {"id":"pan-upgrade","group":"Pantheon","title":"Pantheon upgrades via Divine Vessel + matching map; check PoB notes","tags":["pantheon","maps"]},
+      {"id":"lab-a1-3","group":"Trials","title":"Trials A1–A3: Lower Prison, Crypt, Chamber of Sins, Crematorium, Catacombs, Imperial Gardens","tags":["lab","trials"]},
+      {"id":"lab-a7-8","group":"Trials","title":"Cruel/Merc trials include: Den, CoS L2, Bath House","tags":["lab","trials"]},
+      {"id":"lab-ascendancy","group":"Ascendancy","title":"Ascend path: Hinekora (explode clear) or Ramako (single target); swap links accordingly","tags":["ascendancy","links"]}
+    ]
+  }
+]
+

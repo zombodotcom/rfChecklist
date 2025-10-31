@@ -1,0 +1,18 @@
+[
+  {
+    "act": 7,
+    "title": "Act 7 – Trials, Cruel Lab, Kishara/Maligaro/Gruthkul",
+    "meta": "Second lab prep; Ramako vs Hinekora decision",
+    "items": [
+      {"id":"a7-trials","group":"Trials","title":"Do Crypt (CoS L2) + Den trials for Cruel Lab","tags":["lab","trials"]},
+      {"id":"a7-cruel-lab","group":"Labyrinth","title":"Cruel Lab: Take Hinekora (explode) or Ramako (single target)","tags":["lab","ascendancy"]},
+      {"id":"a7-ramako-swap","group":"Links","title":"If Ramako: swap Flammability → Punishment; Combustion → Swift Affliction","tags":["links","ramako"]},
+      {"id":"a7-auras","group":"Auras","title":"Turn on Skitterbots; run Flesh and Stone (Sand stance) if reservation allows","tags":["auras"]},
+      {"id":"a7-fireflies","group":"Quest","title":"Dread Thicket: collect 7 Fireflies for a skill point","tags":["quest","skillpoint"]},
+      {"id":"a7-kishara","group":"Boss","title":"Kishara: does chaos; don’t curse her; keep moving","tags":["boss","chaos"]},
+      {"id":"a7-maligaro","group":"Boss","title":"Maligaro: avoid chaos slashes; burst with traps","tags":["boss"]},
+      {"id":"a7-gruthkul","group":"Boss","title":"Gruthkul: kite slams; granite for big packs","tags":["boss","flasks"]}
+    ]
+  }
+]
+

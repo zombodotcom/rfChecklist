@@ -1,0 +1,338 @@
+# Pohx's RF Chieftain Campaign Guide Summary
+
+## Pre-Campaign Setup
+- **Download the Path of Building (PoB)** from pohx.net
+- Use the **loadout feature** in PoB (not manual navigation) to track progression
+- Install **Pohx's campaign filter** from his website
+- Use the **regex** from PoB notes to search vendor gear for intelligence/stats
+- Read the **extensive notes section** in PoB organized by level ranges (1-20, 21-40, etc.)
+
+---
+
+## Mule Character (Witch) - Optional but Recommended
+**Purpose:** Get starting gems and intelligence gear for your Marauder
+
+1. Create a Witch character
+2. Get to Mud Flats, collect gear with intelligence
+3. Kill Hailrake for:
+   - Quicksilver flask
+   - Elemental Proliferation support
+4. Get Frost Blink and Flame Wall from Nessa
+5. **Important gems to grab:** Rolling Magma, Arcane Surge, Frost Blink, Flame Wall
+6. Stash everything for your Marauder (especially **goat horn wands** - they have amazing flat fire damage)
+
+---
+
+## Act 1 - The Intelligence Hunt
+
+### Early Levels (1-4)
+- **Main skill:** Rolling Magma + Arcane Surge (don't level Arcane Surge past level 1)
+- **Critical:** You NEED intelligence to use Rolling Magma
+- Check vendors every level if desperate for intelligence gear
+- Use the regex to search vendor inventory for helpful gear
+- At level 4, add **Flame Wall** - shoot Rolling Magma through it for massive damage
+
+### Key Points:
+- **Movement speed boots** are priority
+- Pick up **goat horn wands** (amazing flat fire damage for spells)
+- If you can't find intelligence, you may need to use melee (Ground Slam) temporarily
+- Kill **Hailrake** for quicksilver flask and gems
+- Kill **Brutus** - keep flame wall up, tap rolling magma repeatedly
+
+### When You Get Intelligence (~level 8-10):
+- Equip your goat horn wands
+- Setup: Rolling Magma + Flame Wall + Elemental Proliferation + Combustion
+- The build starts feeling much better here
+
+### Important Vendors:
+- Lower Prison: Get **Combustion** support from Nessa
+
+---
+
+## Act 2 - Transition to RF
+
+### Level 16+ Goal: Get Righteous Fire Running
+
+**Preparation:**
+1. Go to **Library** and buy:
+   - Fire Trap
+   - Efficacy
+   - Elemental Focus
+   - Swift Affliction
+   - Trap and Mine Damage
+   - Burning Damage
+
+2. **Fire Resistance Setup** (CRITICAL):
+   - Need **128+ fire resistance** minimum
+   - Craft fire res on: 2x Ruby Rings, Amulet, Belt, Gloves
+   - Use the **Iron Ring → Ruby Ring recipe** (iron ring + red gem = ruby ring)
+   - Craft at your hideout bench: 16-20% fire res
+
+3. **The Fire Resistance Mastery:**
+   - Take the fire mastery that gives "+2% to maximum Fire Resistance per Rage consumed recently"
+   - This mastery is ESSENTIAL - without it, RF will kill you
+
+4. **Turn on Righteous Fire:**
+   - Get RF gem from Silk after killing Fidelitas
+   - With 128+ fire res + mastery, you'll now regen instead of degen
+
+### Other Act 2 Tasks:
+- Kill all three bandits (Alira, Oak, Kraityn) - help **Kraityn** for 8% movement speed
+- **The Oak Check:** Can you AFK during Oak fight? If yes, your regen is good
+- Complete Wetlands/Weaver for skill point
+- Get **Herald of Thunder** to run alongside RF
+
+---
+
+## Act 3 - First Lab & Gems
+
+### Important Pickups:
+- **Purity of Elements** from quest rewards
+- Start working toward your **4-link** for RF and Fire Trap
+- Gamble at vendors for 4-link gear (around level 28-31)
+
+### Skill Links Evolution:
+**Rolling Magma setup:**
+- Rolling Magma + Combustion + Elemental Proliferation + Life Tap
+
+**Righteous Fire setup (when you get 4-link):**
+- Righteous Fire + Elemental Focus + Burning Damage + Efficacy
+
+**Fire Trap setup:**
+- Fire Trap + Trap and Mine Damage + Combustion + Life Tap
+- (Later swap Combustion for Swift Affliction)
+
+### Movement Setup:
+- Shield Charge + Faster Attacks + Momentum + Life Tap
+- Frost Blink (with Life Tap if possible)
+
+### Lab Trials:
+- Complete **6 trials** across Acts 1-3
+- Trials in: Lower Prison, Crypt, Chamber of Sins, Crematorium, Catacombs, Imperial Gardens
+
+### Boss Tips:
+- **Dominus:** Avoid touch of God (spiral movement), kill tentacles when he teleports
+- **Piety:** Move out of lightning beams, back up when she screeches
+
+---
+
+## Act 4 - First Ascendancy
+
+### Normal Lab (After Act 3):
+- **Choose Taslokai** first ascendancy
+- This gives you **+2% max fire/cold/lightning res per Endurance Charge**
+- Instantly caps your cold/lightning res, lets you focus on fire res + life
+
+### Act 4 Key Points:
+- Pick up **Flame Golem** from Petarus quest (or Stone Golem for more regen)
+- Get the **Deshret's Spirit** skill point (easy - just loot bodies in Dried Lake)
+- Kill Kaom, Daresso, then Malachai
+- **Malachai Tips:** 
+  - Phase 1: Avoid slams, kill tentacles when they spawn
+  - Phase 2: Break hearts, avoid degen pools
+
+### Skill Tree Focus:
+- Rush to **Hardy** (massive life regen cluster)
+- Take the **50 life recovery mastery**
+- Get **Prismatic Skin** for max res
+- Start heading toward **Divine Judgment** (big ele damage node)
+
+---
+
+## Act 5 - Transition to Fire Trap
+
+### Major Change: Rolling Magma → Fire Trap
+- Fire Trap becomes your main clear/single target
+- **Must level Fire Trap** in weapon swap from the moment you buy it!
+
+### Fire Trap Colors:
+- **Green-Green-Blue-Red** (with Combustion)
+- Later: **Green-Green-Green-Red** (Swift Affliction instead of Combustion after 2nd lab)
+
+### Act 5 Bosses:
+- **Utula:** Move away from chaos clouds
+- **Avarius:** Don't stand in beams
+- **Kitava:** 
+  - Avoid heart explosions
+  - Kill adds quickly
+  - Move during fire waves
+  - **You lose 30% resists after killing Kitava** - be prepared!
+
+### Auras:
+- Running: Malevolence, Purity of Elements (or Determination for tankiness)
+- Can add Flesh and Stone later
+- Eventually add Skitterbots
+
+---
+
+## Act 6 - Rebuilding Resists
+
+### After Kitava Penalty:
+- Check all your resistances
+- Re-craft fire res on gear as needed
+- Aim for 75% all res (overcapped fire res is best)
+
+### Key Pickups:
+- Continue looking for 4-link upgrades
+- **Gamble for better gear** - use your gold!
+- Focus on Life + Fire Res + Regen on gear
+
+### Bosses:
+- **Tukohama:** Tanky but slow, just avoid totems
+- **Abberath:** Wait for fire phase to end before damaging
+- **Ryslatha:** Move out of green pools, chaos damage
+
+---
+
+## Act 7 - Cruel Lab Prep
+
+### Lab Trials:
+- Complete trials in: Den, Crypt (Chamber of Sins level 2)
+- After Act 7, you can do **Cruel Lab**
+
+### Cruel Lab - Second Ascendancy:
+**Two choices here:**
+1. **Hinekora (Recommended by Pohx):** 
+   - 5% chance for explosions
+   - Great for clear speed and fun
+   - More aggressive playstyle
+   
+2. **Ramako Sun's Light (PoB Default):**
+   - -20% enemy fire res when standing still
+   - Better single target
+   - **If you take this:** 
+     - Replace Flammability with **Punishment** curse
+     - Replace Combustion with **Swift Affliction** on Fire Trap
+     - Standing still is instantaneous (shield charge, casting, etc. counts)
+
+### Act 7 Tasks:
+- Kill Greust, Gruthkul, Maligaro, Shavronne, Doedre
+- **Kishara Fight:** She eats curses and gains chaos damage - don't curse her!
+
+---
+
+## Act 8 - Pantheon Powers
+
+### Key Pantheon:
+- **Brine King (Major):** Cannot be stunned if stunned recently (take first)
+- **Ralakesh (Minor):** Bleed immunity (get before Toxic Sewers)
+
+### Act 8 Progression:
+- Doedre's Cesspool → Quay → Resurrection Site
+- Get **Temporal Anomaly** from Clarissa quest for skill point
+- Lunaris/Solaris temples
+- **Solaris Temple Level 2** has the fire damage craft recipe
+
+### Boss Tips:
+- **Doedre:** Move between forms (green/red/purple), click valve to cleanse stacks
+- **Lunaris/Solaris:** Straightforward, just avoid telegraphed attacks
+
+---
+
+## Act 9 - Flask Upgrades
+
+### Important Flasks:
+- **Ruby Flask:** +40% fire res + 5% max fire res (huge regen boost)
+- **Granite Flask:** Massive armor boost (especially with Determination)
+- These make you much tankier
+
+### Act 9 Bosses:
+- Trinity fight in Quarry
+- The Depraved Trinity in Rotting Core (chaos damage - be careful)
+
+### Gear Focus:
+- Keep gambling for upgrades
+- Look for **life, fire res, dexterity** on gear
+- 4-links are still your priority
+
+---
+
+## Act 10 - Final Push
+
+### Before Kitava:
+- Do **Merciless Lab** for final 2 ascendancy points
+- Complete remaining trials
+
+### Merciless Lab - Final Ascendancy:
+- Take **Ramako Sun's Light** (if you didn't already)
+- OR take remaining Hinekora nodes
+
+### Final Kitava Fight:
+- Same mechanics as Act 5
+- Avoid overlapping circles in final phase
+- Move during fire waves
+- **You lose another 30% resists after this** (60% total penalty)
+
+---
+
+## Post-Campaign Priorities
+
+1. **Fix Resistances:** 75% all res mandatory
+2. **Get 4-link Elder Helmet:**
+   - Craft with Harvest "Reforge Fire"
+   - Looking for: Concentrated Effect + Burning Damage
+   - Turns 4-link into 6-link for Fire Trap
+
+3. **Get Shaper Shield:**
+   - 3-5% life recovery on block
+   - Massive survivability boost
+
+4. **Ignite Proliferation:**
+   - Either: Fan the Flames cluster jewel
+   - Or: Exarch implicits on gloves
+   - This makes clear speed amazing
+
+5. **Level 21 Fire Trap:**
+   - Buy multiple level 20 Fire Traps
+   - Corrupt with Vaal orbs for 21
+   - Huge damage boost
+
+---
+
+## Key Tips Throughout:
+
+### Leveling Gems:
+- **ALWAYS level Fire Trap** - this is mandatory
+- Blood Rage, Swift Affliction, Faster Attacks can lag behind
+
+### Dexterity Solutions:
+- Take the +30 Dex/Int node near Marauder start (temporary)
+- Craft Dex on gear
+- Use turquoise amulet (Dex+Int implicit)
+
+### Gambling Strategy:
+- Gamble at every town vendor
+- Focus on: Gloves, Helmet, Boots (can't get links on weapons/shields easily)
+- Look for 4-links with right colors
+
+### Damage Scaling:
+- Life (RF scales with life)
+- Fire Damage
+- Damage over Time Multiplier (best stat)
+- Elemental Damage
+- Area Damage
+- Max Fire Resistance (more regen)
+
+### Common Mistakes:
+- Not leveling Fire Trap
+- Trying to use Vitality on Life with Arrogance (too much link pressure)
+- Not taking Spiritual Aid (gives access to minion damage nodes)
+- Forgetting to take the fire mastery in Act 2
+- Not maintaining 75%+ fire resistance
+
+---
+
+## Skill Tree Priorities:
+
+1. Fire Mastery (+2% max fire res)
+2. Hardy cluster (life regen)
+3. Divine Judgment (elemental damage)
+4. Acrimony (DoT multi)
+5. Life nodes (get to 2k+ life ASAP)
+6. Spiritual Aid (minion damage = damage for you)
+7. Sovereignty (for aura management)
+8. Purity of Flesh (chaos res)
+
+---
+
+This guide should get you through the campaign smoothly! Remember to check the PoB notes for your specific level range, and don't hesitate to gamble for gear upgrades. Good luck, Exile!

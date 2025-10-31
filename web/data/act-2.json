@@ -1,0 +1,17 @@
+[
+  {
+    "act": 2,
+    "title": "Act 2 – Zones & Tasks",
+    "meta": "Enable RF @16; bandits; bench crafts; trials",
+    "items": [
+      {"id":"a2-bandits","group":"Forest Encampment","title":"Choose bandits: Help Kraityn (8% MS) or kill all for point","tags":["bandits"]},
+      {"id":"a2-rubyrecipe","group":"Town Craft","title":"Vendor 2x (Iron Ring + Red Gem) → 2x Ruby Rings","tags":["craft","res"]},
+      {"id":"a2-bench-fire","group":"Town Craft","title":"Bench-craft Fire Res on amulet/belt/gloves (Transmute cost)","tags":["craft","res"]},
+      {"id":"a2-mastery","group":"Passive Tree","title":"Fire Mastery for RF sustain (regen per uncapped fire res)","tags":["mastery","sustain"]},
+      {"id":"a2-fidelitas","group":"Chamber of Sins","title":"Kill Fidelitas → buy Righteous Fire from Silk; enable RF","tags":["rf","gems"]},
+      {"id":"a2-trials","group":"Trials","title":"Complete The Crypt trial; Chamber of Sins L1 trial","tags":["lab"]},
+      {"id":"a2-movement","group":"Movement","title":"Aim for Shield Charge + Faster Attacks + Momentum + Life Tap (G G R R)","tags":["movement","links"]}
+    ]
+  }
+]
+

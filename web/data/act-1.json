@@ -1,0 +1,17 @@
+[
+  {
+    "act": 1,
+    "title": "Act 1 – Zones & Tasks",
+    "meta": "Rolling Magma + Flame Wall; find INT; Combustion; Trial",
+    "items": [
+      {"id":"a1-twilight","group":"Twilight Strand","title":"Enable skills; set Attack Without Moving on key skills","tags":["movement","setup"]},
+      {"id":"a1-town-regex","group":"Lioneye’s Watch","title":"Vendor regex for INT, 3-links, movement boots","tags":["vendors","regex"]},
+      {"id":"a1-rm-arcane","group":"Lioneye’s Watch","title":"Socket Rolling Magma + Arcane Surge (keep Arcane Surge low)","tags":["links","gems"]},
+      {"id":"a1-hailrake","group":"Tidal Island","title":"Kill Hailrake → Quicksilver + Elemental Prolif","tags":["flask","gems"]},
+      {"id":"a1-flamewall","group":"Mud Flats","title":"At level 4 add Flame Wall; shoot RM through wall","tags":["links"]},
+      {"id":"a1-lowerprison-trial","group":"Lower Prison","title":"Complete Lab Trial; buy Combustion from Nessa and link to RM","tags":["lab","vendors","links"]},
+      {"id":"a1-merveil","group":"Cavern/Merveil","title":"Frost Blink for instant reposition; avoid chill puddles; RM into FW","tags":["boss","movement"]}
+    ]
+  }
+]
+

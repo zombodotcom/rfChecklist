@@ -1,0 +1,16 @@
+[
+  {
+    "act": 10,
+    "title": "Act 10 – Merc Lab, Kitava, Post-campaign setup",
+    "meta": "Finalize ascendancy; prepare for -60% res total",
+    "items": [
+      {"id":"a10-merc-trials","group":"Trials","title":"Ensure all trials done (incl. Bath House) → Merc Lab","tags":["lab","trials"]},
+      {"id":"a10-merc-lab","group":"Labyrinth","title":"Merc Lab: take remaining ascendancy (Ramako or Hinekora path)","tags":["lab","ascendancy"]},
+      {"id":"a10-kitava","group":"Boss","title":"Kitava A10: avoid overlaps; move during fire waves; kill adds fast","tags":["boss","tips"]},
+      {"id":"a10-penalty","group":"Aftermath","title":"After Kitava: total -60% res. Re-cap immediately","tags":["res","penalty"]},
+      {"id":"a10-post-elderhelm","group":"Mapping Prep","title":"Craft Elder helm (Conc Effect + Burning) to 6-link Fire Trap (4L + 2 mods)","tags":["craft","mapping"]},
+      {"id":"a10-post-shaper","group":"Mapping Prep","title":"Get Shaper shield (3–5% life on block) and start block setup later","tags":["block","defense"]}
+    ]
+  }
+]
+

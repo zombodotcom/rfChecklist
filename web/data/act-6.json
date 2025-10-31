@@ -1,0 +1,17 @@
+[
+  {
+    "act": 6,
+    "title": "Act 6 – Rebuild Resists, Tukohama/Abberath/Ryslatha",
+    "meta": "-30% res recovery, craft fire res, flask setup",
+    "items": [
+      {"id":"a6-recap","group":"Resistances","title":"Re-cap all resists after -30% penalty; overcap fire if possible","tags":["res","craft"]},
+      {"id":"a6-craft","group":"Bench","title":"Bench craft Fire Res on open suffixes (amulet, belt, gloves)","tags":["craft"]},
+      {"id":"a6-ruby-granite","group":"Flasks","title":"Ensure Ruby + Granite flasks; use Ruby during heavy degen","tags":["flasks"]},
+      {"id":"a6-cb-immune","group":"Defenses","title":"Get Corrupted Blood immunity (tree mastery/jewel) before The Beacon","tags":["defense","immunity"]},
+      {"id":"a6-tukohama","group":"Boss","title":"Tukohama: avoid totems; steady movement","tags":["boss"]},
+      {"id":"a6-abberath","group":"Boss","title":"Abberath: wait out fire-DR phase; dodge meteors then burst","tags":["boss","tips"]},
+      {"id":"a6-ryslatha","group":"Boss","title":"Ryslatha: chaos pools—keep moving; consider Purity of Flesh nodes","tags":["boss","chaos"]}
+    ]
+  }
+]
+

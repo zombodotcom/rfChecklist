@@ -1,0 +1,14 @@
+[
+  {
+    "act": 0,
+    "title": "Pre-Campaign Setup",
+    "meta": "Filters, PoB loadout, regex, optional mule prep",
+    "items": [
+      {"id":"pre-filter","group":"Setup","title":"Install Pohx campaign loot filter","tags":["filter"]},
+      {"id":"pre-pob","group":"Setup","title":"Import PoB, use Loadout, open notes for level bracket","tags":["pob"]},
+      {"id":"pre-regex","group":"Setup","title":"Copy vendor regex from PoB notes for INT/links boots","tags":["regex","vendors"]},
+      {"id":"pre-currency","group":"Setup","title":"Save ≥4 Transmutation orbs for fire-res bench crafts","tags":["craft","currency"]}
+    ]
+  }
+]
+

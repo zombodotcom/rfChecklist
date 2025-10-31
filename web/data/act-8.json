@@ -1,0 +1,16 @@
+[
+  {
+    "act": 8,
+    "title": "Act 8 – Brine King, Ralakesh, Doedre/Lunaris/Solaris",
+    "meta": "Pantheon unlocks; lab trial in Bath House",
+    "items": [
+      {"id":"a8-brineking","group":"Pantheon","title":"Select Brine King: stun chain immunity (must enable)","tags":["pantheon"]},
+      {"id":"a8-ralakesh","group":"Pantheon","title":"Get Ralakesh minor: strong bleed protection for later zones","tags":["pantheon","bleed"]},
+      {"id":"a8-bath-trial","group":"Trials","title":"Bath House: complete lab trial for Merc Lab prep","tags":["lab","trials"]},
+      {"id":"a8-bath-boss","group":"Skill Point","title":"Bath House arena: tough bosses—use Granite/Ruby; don’t face-tank","tags":["boss","skillpoint"]},
+      {"id":"a8-doedre","group":"Boss","title":"Doedre: cleanse stacks at valve; RF can kill pillars—use Ruby/Granite","tags":["boss","tips"]},
+      {"id":"a8-lun-solar","group":"Boss","title":"Lunaris/Solaris: dodge telegraphs; granite vs phys, ruby vs fire","tags":["boss","flasks"]}
+    ]
+  }
+]
+

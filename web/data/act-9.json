@@ -1,0 +1,16 @@
+[
+  {
+    "act": 9,
+    "title": "Act 9 – Quarry, Trinity pieces, Water micro-tip",
+    "meta": "Ruby/Granite usage; chaos-heavy zones",
+    "items": [
+      {"id":"a9-water-tip","group":"Boss Tip","title":"Water phase trick: you can swim with Ruby/Life flask to ignore patterns (only if regen strong)","tags":["tips","flasks"]},
+      {"id":"a9-quarry","group":"Zones","title":"Quarry mini-bosses hit hard; kite and drop traps; avoid porcupines","tags":["zones","danger"]},
+      {"id":"a9-gamble","group":"Vendors","title":"Consider another gamble round for helm/boots/gloves/body","tags":["vendors","gear"]},
+      {"id":"a9-dex-check","group":"Attributes","title":"Ensure enough Dexterity for Fire Trap; craft +30 Dex on gear if needed","tags":["dex","gear"]},
+      {"id":"a9-immortal-flesh","group":"Gear","title":"Lvl 54+: consider Immortal Flesh belt for big regen; cheap in trade","tags":["gear","regen"]},
+      {"id":"a9-shakari","group":"Boss","title":"Shakari (Bottled Storm): move with boss phases; avoid DoTs","tags":["boss","chaos"]}
+    ]
+  }
+]
+
